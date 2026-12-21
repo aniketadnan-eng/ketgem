@@ -1,0 +1,208 @@
+{
+  "mode": "hybrid",
+  "mock": true,
+  "passed": 20,
+  "total": 20,
+  "rows": [
+    {
+      "slug": "01-failing-unit-test",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 203,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "02-rename-across-files",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 7,
+      "tokens": 0,
+      "wallMs": 247,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "03-cli-flag",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 160,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "04-small-function-tests",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 157,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "05-find-definition",
+      "pass": true,
+      "reason": "reply ok",
+      "steps": 2,
+      "tokens": 0,
+      "wallMs": 5,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "06-syntax-error",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 180,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "07-config-update",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 11,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "08-add-logging",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 159,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "09-delete-dead-code",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 97,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "10-multi-file-refactor",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 7,
+      "tokens": 0,
+      "wallMs": 303,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "11-create-file-spec",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 166,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "12-merge-conflict",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 11,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "13-off-by-one",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 180,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "14-input-validation",
+      "pass": true,
+      "reason": "cmd ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 167,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "15-readme-section",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 10,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "16-run-command-report",
+      "pass": true,
+      "reason": "reply ok",
+      "steps": 2,
+      "tokens": 0,
+      "wallMs": 71,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "17-missing-file-error",
+      "pass": true,
+      "reason": "reply ok",
+      "steps": 2,
+      "tokens": 0,
+      "wallMs": 2,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "18-stale-file-edit",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 10,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "19-long-output-command",
+      "pass": true,
+      "reason": "reply ok",
+      "steps": 2,
+      "tokens": 0,
+      "wallMs": 69,
+      "tier": "cloud",
+      "fallbacks": 0
+    },
+    {
+      "slug": "20-vague-followup",
+      "pass": true,
+      "reason": "file ok",
+      "steps": 4,
+      "tokens": 0,
+      "wallMs": 91,
+      "tier": "cloud",
+      "fallbacks": 0
+    }
+  ]
+}
